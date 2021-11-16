@@ -5,8 +5,9 @@ Account Setup
 
 To sign up for a CyVerse account, go to their homepage at <https://cyverse.org/> and click on the blue 'Create Account' box or access the new user portal at <https://user.cyverse.org/signup>. Follow the on-screen instructions to enter your information. 
 
+<br>
 
-
+![sign up](https://github.com/umaine-research/metebarcoding-docker/blob/main/images/sign_up.png)
 
 <br>
 
@@ -16,7 +17,9 @@ You can access the DE at <https://de.cyverse.org/>, or after logging in and clic
 
 <br>
 
+![DE nav](https://github.com/umaine-research/metebarcoding-docker/blob/main/images/DE_nav.png)
 
+<br>
 
 Help
 ============
