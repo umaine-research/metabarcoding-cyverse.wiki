@@ -1,14 +1,24 @@
 <img src="https://cyverse.org/sites/default/files/inline-images/cyverse_cmyk.png" width="800">
 
-Metabarcoding Analysis Using a custom CyVerse App
+Account Setup
 ============
 
-If you are interested in obtaining more information about using the CyVerse App for your research needs, please contact UMaine’s [ARCSIM](https://umaine.edu/arcsim/) group at [um.arcsim@maine.edu](mailto:um.arcsim@maine.edu).
+To sign up for a CyVerse account, go to their homepage at <https://cyverse.org/> and click on the blue 'Create Account' box or access the new user portal at <https://user.cyverse.org/signup>. Follow the on-screen instructions to enter your information. 
 
-This app and underlying docker image (accessible on DockerHub at `````lmjack/metabarcoding`````) was built to run metabarcoding analysis using Cutadapt, FastQC and Dada2 using the interactive RStudio discovery environment on the CyVerse platform.
+
+
 
 <br>
 
-System Help
+Discovery Environment
 ============
+You can access the DE at <https://de.cyverse.org/>, or after logging in and clicking on the 'Launch' button under Discovery Environment. If you are not able to access DE, you will need to request access by clicking on the 'request access' button.
+
+<br>
+
+
+
+Help
+============
+
 >For questions regarding your CyVerse account, getting access to the Visual and Interactive Computing Environment (VICE) or Discovery Environment (DE), please contact CyVerse directly using the following options.
