@@ -29,8 +29,15 @@ You can access the DE at <https://de.cyverse.org/>, or after logging in and clic
 <br>
 
 ### Data Store
-Within the DE, you can access the Data Store by clicking on the "Data" icon on the left navigation bar. This will bring you to your personal folders, community 'public' folders, and folders/files shared with you. You can upload folders directly from your desktop using the upload tab, and selecting the 'browse local' drop-down option, or you can upload raw files from a url using the 'import from URL' option.
+Within the DE, you can access the [Data Store](https://cyverse.org/data-store) by clicking on the "Data" icon on the left navigation bar. This will bring you to your personal folders, community 'public' folders, and folders/files shared with you. You can upload folders directly from your desktop using the upload tab, and selecting the 'browse local' drop-down option, or you can upload raw files from a url using the 'import from URL' option.
 
+
+Additional methods to manage data files and transfer:
+
+- [Cyberduck](https://cyberduck.io/download/) is an external software tool that allows you to drag-and-drop files to and from your CyVerse data store. For installation instructions and how to connect your CyVerse account to the Cyberduck software, follow the steps in the CyVerse tutorial [here](https://learning.cyverse.org/projects/data_store_guide/en/latest/step1.html).
+<br>
+
+- iCommands is a collection of commands for Linux and Mac OS operating systems that are used in the iRODS system to interact with the CyVerse Data Store. Many commands are very similar to Unix utilities. For example, to list files and directories, in Linux you use `ls`, but in iCommands you use `ils`. While iCommands are great for all transfers and for automating tasks via scripts, they are the best choice for large files (> 2 GB each) and for bulk file transfers (many small files). iCommands is a command line tool, and is operated through a terminal, which can be done using the CyVerse cloud shell detailed above. For more information on using iCommands and how to install, follow the steps in the CyVerse tutorial [here](https://learning.cyverse.org/projects/data_store_guide/en/latest/step2.html).
 <br>
 
 Help
