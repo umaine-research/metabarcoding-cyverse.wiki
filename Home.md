@@ -1,5 +1,9 @@
 <img src="https://cyverse.org/sites/default/files/inline-images/cyverse_cmyk.png" width="800">
 
+### CyVerse is an NSF-funded open science workspace to easily manage all your data and research in one place. This resource provides a platform for data storage, bioinformatics tools, image analyses, and cloud services in a free, easy to use interface.
+
+<br>
+
 Account Setup
 ============
 
