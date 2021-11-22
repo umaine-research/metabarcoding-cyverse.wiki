@@ -16,7 +16,7 @@ You can add large files and folders stored on Github through the use of CyVerse 
 2. Launch a cloud shell analysis using the icon in the DE left navigation bar
 
 3. Clone Github repo
-	`git clone https://github.com/laurajackson/Metabarcoding.git`
+	`git clone <github_repo_name>.git`
 
 4. Move the data into the datastore using iCommands through the cloud shell analysis terminal
 	`iinit`
